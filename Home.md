@@ -3,6 +3,24 @@ Welcome to the UrlAutoRedirector wiki!
 ## Overview
 UrlAutoRedirector is a chrome extension that enables you to skip certain pages, mostly useless referral/ad pages, after you click on affiliate links. By doing so, it gets you directly to your destination page.
 
+## Usage
+
+### New Tab/Current Tab
+
+Redirection can be done in either new tab or current tab. For original design, redirection in new tab is reserved to allow users to see the chain of redirections.
+
+### Prompt Badge
+
+While a redirection happens, the redirected page will prompt a ```Redirected by URL Auto Redirector``` badge.
+
+We are considering to allow users to decide whether allow the badge occurs or not.
+
+### Rules Setting
+
+```Source``` and ```Destination``` is critical for a rule. While ```RegExp``` is checked, URL Auto Redirector will parse ```Source``` and ```Destination``` using regular expression. Otherwise, there is a whole-word matching.
+
+Hint: Protocol(e.g http) cannot be omitted.
+
 ## Rules
 We have several preset rules as default. You might add your own rule in the option page.
 
