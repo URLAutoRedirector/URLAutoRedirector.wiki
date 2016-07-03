@@ -17,9 +17,13 @@ We are considering to allow users to decide whether allow the badge occurs or no
 
 ### Rules Setting
 
-```Source``` and ```Destination``` is critical for a rule. While ```RegExp``` is checked, URL Auto Redirector will parse ```Source``` and ```Destination``` using regular expression. Otherwise, there is a whole-word matching.
+```Source```, ```Destination``` and ```RegExp``` are critical for a rule.
 
-Hint: Protocol(e.g http) cannot be omitted.
+While ```RegExp``` is checked, URL Auto Redirector will parse ```Source``` and ```Destination``` using regular expression, following JavaScript RegExp engine. For more information about regular expression, check [](https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions).
+
+Otherwise, it would be a whole-word matching.
+
+Hint: Protocols(e.g. http://) cannot be omitted.
 
 ## Rules
 We have several preset rules as default. You might add your own rule in the option page.
