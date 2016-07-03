@@ -4,7 +4,12 @@ Welcome to the UrlAutoRedirector wiki!
 UrlAutoRedirector is a chrome extension that enables you to skip certain pages, mostly useless referral/ad pages, after you click on affiliate links. By doing so, it gets you directly to your destination page.
 
 ## Rules
-We have several built-in rules as default. You may add your own in the option page.
+We have several built-in rules as default. You might add your own in the option page.
 
 ## Compatibility
 Current version has been tested on Chrome 64-bit, version 44 through 51, both on Mac OS and Windows.
+
+## Contributing
+* If you think you've found a bug with URL Auto Redirector, [open an issue](https://github.com/crispgm/UrlAutoRedirector/issues/new).
+* If you have useful rules in getting convenience by URL Auto Redictor, comment in the [Collection of awesome rules](https://github.com/UrlAutoRedirector/UrlAutoRedirector/issues/17).
+* PR(Pull Request) is welcomed.
