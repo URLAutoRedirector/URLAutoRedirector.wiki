@@ -8,7 +8,7 @@ We have several preset rules as default. You might add your own rule in the opti
 
 We encourage users to share rules by ```Export``` ```Import``` rules.
 
-And we receive orders for add your awesome rules in preset rules list. See [contributing](#Contributing).
+And we receive orders for add your awesome rules in preset rules list. See [contributing](#contributing).
 
 ## Compatibility
 Current version has been tested on Chrome 64-bit, version 44 through 51, both on Mac OS and Windows.
